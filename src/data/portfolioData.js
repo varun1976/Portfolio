@@ -1,4 +1,4 @@
-import profileImg from '../assets/react.svg'
+import profileImg from '../assets/profile.png'
 
 export const portfolioData = {
   name: 'Varun Kondreddy',
