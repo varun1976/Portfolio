@@ -114,7 +114,7 @@ function Contact() {
       </div>
 
       <Reveal className="rounded-xl bg-[#D96846] p-8 shadow-raised max-tablet:p-6 neo-transition border border-white/20" delay={0.15}>
-        <form className="flex flex-col gap-5" noValidate onSubmit={handleSubmit}>
+        <form className="flex flex-col gap-5" noValidate autoComplete="off" onSubmit={handleSubmit}>
           <div className="flex items-center justify-between">
             <span className="text-[16px] font-bold text-white">Start a conversation</span>
             <div className="grid size-9 place-items-center rounded-sm bg-[#596235] text-white shadow-raised-sm border border-white/20">
@@ -136,6 +136,7 @@ function Contact() {
                 }`}
               name="name"
               type="text"
+              autoComplete="off"
               value={formData.name}
               onChange={handleChange}
               placeholder="Your name"
@@ -156,6 +157,7 @@ function Contact() {
                 }`}
               name="email"
               type="email"
+              autoComplete="off"
               value={formData.email}
               onChange={handleChange}
               placeholder="you@example.com"
@@ -176,6 +178,7 @@ function Contact() {
                 }`}
               name="message"
               rows="4"
+              autoComplete="off"
               value={formData.message}
               onChange={handleChange}
               placeholder="Tell me a little about your idea..."
