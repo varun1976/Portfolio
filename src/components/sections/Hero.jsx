@@ -67,7 +67,7 @@ const approachBadgeVariants = {
 }
 
 function Hero({ onNavigate }) {
-  const { hero, resumeUrl } = portfolioData
+  const { hero, resumeUrl, name } = portfolioData
 
   return (
     <section id="home" data-label="Home" className="relative mx-auto grid min-h-[660px] max-w-[1140px] grid-cols-[1fr_.85fr] items-center gap-[50px] overflow-hidden px-6 pb-[120px] pt-[110px] max-tablet:min-h-0 max-tablet:grid-cols-1 max-tablet:gap-[40px] max-tablet:px-4 max-tablet:pt-[90px]">
@@ -134,11 +134,19 @@ function Hero({ onNavigate }) {
         animate="visible"
         variants={profileAssemblyVariants}
       >
-        <div className="group relative flex size-[370px] items-center justify-center rounded-full bg-[#D96846] shadow-raised-lg border border-white/20 max-tablet:size-[310px] max-small:size-[270px]">
+        <div className="relative flex size-[370px] items-center justify-center rounded-full bg-[#D96846] shadow-raised-lg border border-white/20 max-tablet:size-[310px] max-small:size-[270px]">
           <div className="neo-inset-deep flex size-[320px] items-center justify-center overflow-hidden rounded-full p-4 max-tablet:size-[265px] max-small:size-[230px]">
-            <div className="size-full rounded-full bg-gradient-to-br from-[#596235] to-[#D96846] flex items-center justify-center border border-white/30 shadow-raised-sm">
-              <span className="font-serif text-8xl italic font-bold text-white">VK</span>
-            </div>
+            {hero.image ? (
+              <img
+                src={hero.image}
+                alt={name}
+                className="size-full rounded-full object-cover object-top border border-white/30 shadow-raised-sm"
+              />
+            ) : (
+              <div className="size-full rounded-full bg-gradient-to-br from-[#596235] to-[#D96846] flex items-center justify-center border border-white/30 shadow-raised-sm">
+                <span className="font-serif text-8xl italic font-bold text-white">VK</span>
+              </div>
+            )}
           </div>
         </div>
 

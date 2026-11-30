@@ -14,7 +14,7 @@ export const experiences = [
     role: 'Software Engineer Intern',
     company: 'Visa .Inc',
     description:
-      'Developed a dynamic simulator-response feature using REST APIs, enabled self-service generation and consumption of TC33A settlement files, and added support for SCMP and ISO 8583 formats. Analyzed 72 trigger stories, identifying potential savings of 340+ engineering hours.',
+      'Developed a dynamic simulator-response capability, enabling merchants and banks to configure response fields, generate and consume TC33A settlement files, and certify their systems independently. Supports REST, SCMP, and ISO 8583 message formats, reducing engineering dependency and simplifying end-to-end testing.',
     tags: ['Core Java', 'Kubernetes', 'Jira', 'Jenkins', 'Git'],
   },
   {
@@ -23,7 +23,7 @@ export const experiences = [
     role: 'Software Engineer Intern',
     company: 'Infomatic Labs',
     description:
-      'Gained hands-on experience with software development fundamentals, MERN stack technologies, Python, version control, and collaborative development workflows.',
+      'Gained hands-on experience with software development fundamentals, MERN stack technologies, version control, and collaborative development workflows.',
     tags: ['AWS', 'MERN Stack', 'Git', 'Team Collaboration'],
   },
   {
@@ -33,7 +33,7 @@ export const experiences = [
     company: 'Learning • Building • Experimenting',
     description:
       'Built a foundation in Java, data structures and algorithms, web development, and system design through practical projects and continuous learning.',
-    tags: ['Java', 'DSA', 'System Design', 'Web Development', 'Cloud'],
+    tags: ['Java', 'DSA', 'System Design', 'Web Development', 'Cloud & DevOps'],
   },
 ]
 

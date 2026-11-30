@@ -6,12 +6,12 @@ export const socialLinks = [
   },
   {
     label: 'LinkedIn',
-    icon: 'web',
+    icon: 'linkedin',
     href: 'https://www.linkedin.com/in/varun-kondreddy/',
   },
   {
     label: 'GitHub',
-    icon: 'code',
+    icon: 'github',
     href: 'https://github.com/varun1976/',
   },
 ]
