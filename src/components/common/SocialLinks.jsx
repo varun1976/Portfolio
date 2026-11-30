@@ -1,7 +1,7 @@
-import { ArrowUpRight, Code2, Globe2, Mail } from 'lucide-react'
+import { ArrowUpRight, Github, Globe2, Linkedin, Mail } from 'lucide-react'
 import { motion, useReducedMotion } from 'framer-motion'
 
-const icons = { code: Code2, web: Globe2, email: Mail }
+const icons = { github: Github, linkedin: Linkedin, email: Mail }
 
 function SocialLinks({ links }) {
   const reduceMotion = useReducedMotion()
